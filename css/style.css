@@ -1,0 +1,1063 @@
+/*----------------------------------------------------
+@File: Default Styles
+@Author: Rocky Ahmed
+@URL: http://wethemez.com
+@Author E-mail: rockybd1995@gmail.com
+@Description: Styling for the Honey Wedding theme with smooth page transitions and Bootstrap support.
+---------------------------------------------------- */
+
+/*=====================================================================
+Table of Contents:
+01/ Imports & Variables
+02/ Global Styles
+03/ Typography
+04/ Layout & Spacing
+05/ Header
+06/ Banner
+07/ Blog & Posts
+08/ Travel Category
+09/ Places & Gallery
+10/ Widgets
+11/ Forms
+12/ Footer
+13/ Buttons
+14/ Page Transitions
+15/ Responsive
+=====================================================================*/
+
+/* 01/ Imports & Variables
+---------------------------------------------------- */
+@import url("https://fonts.googleapis.com/css?family=Playfair+Display:700|Roboto:400,500");
+
+:root {
+  --primary-color: #081113;
+  --secondary-color: #ff8c00;
+  --background-light: #f1f9ff;
+  --text-dark: #222222;
+  --text-light: #777777;
+  --white: #ffffff;
+  --border-light: #dddddd;
+  --border-dark: #eeeeee;
+}
+
+/* 02/ Global Styles
+---------------------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  line-height: 26px;
+  color: var(--text-light);
+  font-weight: normal;
+}
+
+a {
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+a:hover,
+a:focus {
+  text-decoration: none;
+  outline: none;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+button:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+/* 03/ Typography
+---------------------------------------------------- */
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Playfair Display", serif;
+  font-weight: bold;
+  color: var(--text-dark);
+  margin: 0;
+}
+
+h1 { font-size: 36px; }
+h2 { font-size: 30px; }
+h3 { font-size: 24px; }
+h4 { font-size: 18px; }
+h5 { font-size: 16px; }
+h6 { font-size: 14px; }
+
+.main_title {
+  text-align: left;
+  max-width: 510px;
+  margin-bottom: 50px;
+}
+
+.main_title h1 {
+  font-size: 48px;
+}
+
+.main_title p {
+  font-size: 16px;
+  margin-top: 30px;
+}
+
+/* 04/ Layout & Spacing
+---------------------------------------------------- */
+.container {
+  max-width: 1200px;
+}
+
+.section-gap {
+  padding: 150px 0;
+}
+
+.p_120 { padding: 120px 0; }
+.p_100 { padding: 100px 0; }
+.pad_top { padding-top: 120px; }
+.p0 { padding-left: 0; padding-right: 0; }
+.mt-25 { margin-top: 25px; }
+.mt-50 { margin-top: 50px; }
+.mt-100 { margin-top: 100px; }
+.mt-240 { margin-top: 240px; }
+.mt-480 { margin-top: 480px; }
+.mt--60 { margin-top: -60px; }
+.mb-20 { margin-bottom: 20px; }
+.mb-30 { margin-bottom: 30px; }
+
+/* 05/ Header
+---------------------------------------------------- */
+.header_area {
+  position: absolute;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 99;
+  transition: background 0.4s ease;
+}
+
+.header_area .navbar {
+  background: transparent;
+  /* padding: 10px 0; */
+}
+
+.header_area .navbar .navbar-brand.logo_h img {
+  max-width: 100px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.header_area .navbar .navbar-nav.menu_nav {
+  display: flex;
+  align-items: center;
+}
+
+.header_area .navbar .navbar-nav.menu_nav .nav-item {
+  margin-right: 20px;
+}
+
+.header_area .navbar .navbar-nav.menu_nav .nav-item .nav-link {
+  font: 500 14px/60px "Roboto", sans-serif;
+  text-transform: capitalize;
+  color: var(--text-dark);
+  padding: 0 15px;
+}
+
+.header_area .navbar .navbar-nav.menu_nav .nav-item:hover .nav-link,
+.header_area .navbar .navbar-nav.menu_nav .nav-item.active .nav-link {
+  color: var(--primary-color);
+}
+
+/* Navbar Toggler */
+.header_area .navbar .navbar-toggler {
+  border: none;
+  padding: 5px;
+}
+
+.header_area .navbar .navbar-toggler .icon-bar {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background-color: var(--text-dark);
+  margin: 4px 0;
+  transition: all 0.2s ease;
+}
+
+.header_area .navbar .navbar-toggler[aria-expanded="true"] .icon-bar:nth-child(2) {
+  opacity: 0;
+}
+
+.header_area .navbar .navbar-toggler[aria-expanded="true"] .icon-bar:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.header_area .navbar .navbar-toggler[aria-expanded="true"] .icon-bar:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Navbar Fixed */
+.header_area.navbar_fixed .main_menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: var(--white);
+  box-shadow: 0 3px 16px rgba(0, 0, 0, 0.1);
+  z-index: 999;
+  transition: background 0.4s ease;
+}
+
+/* .header_area.navbar_fixed .navbar {
+  padding: 10px 0;
+} */
+
+.header_area.navbar_fixed .navbar .navbar-nav.menu_nav .nav-item .nav-link {
+  line-height: 50px;
+}
+
+.header_area.navbar_fixed .navbar .search_btn {
+  line-height: 40px;
+}
+
+/* 06/ Banner
+---------------------------------------------------- */
+.home_banner_area {
+  padding: 120px 0;
+  background: var(--background-light);
+}
+
+.home_banner_area .blog_text img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.home_banner_area .blog_text h2 {
+  font-size: 28px;
+  color: var(--text-dark);
+  margin-bottom: 10px;
+}
+
+.home_banner_area .blog_text p {
+  font-size: 16px;
+  color: #555555;
+  margin-bottom: 15px;
+}
+
+.home_banner_area .owl-dots {
+  text-align: center;
+  margin-top: -68px;
+  margin-bottom: 42px;
+}
+
+.home_banner_area .owl-dot {
+  height: 2px;
+  width: 50px;
+  display: inline-block;
+  background: rgba(238, 238, 238, 0.45);
+  transition: all 0.3s linear;
+}
+
+.home_banner_area .owl-dot.active {
+  height: 6px;
+  top: 2px;
+  background: var(--white);
+  border-radius: 7px;
+}
+
+/* 07/ Blog & Posts
+---------------------------------------------------- */
+.blog-meta {
+  border-bottom: 1px solid var(--border-light);
+  padding: 10px 0;
+}
+
+.blog-meta a {
+  color: var(--text-light);
+}
+
+.blog-meta .meta {
+  font-size: 13px;
+}
+
+.blog-meta .meta .icon {
+  margin-left: 24px;
+}
+
+.blog-meta .read_more {
+  color: var(--text-dark);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.blog-meta .read_more:hover {
+  opacity: 0.7;
+}
+
+.popular_post {
+  padding-bottom: 120px;
+}
+
+.popular_post .single-popular-post {
+  background: var(--background-light);
+  margin-bottom: 30px;
+  padding: 15px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  transition: all 0.3s linear;
+}
+
+.popular_post .single-popular-post .icon {
+  width: 100px;
+  height: 100px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.popular_post .single-popular-post .icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.popular_post .single-popular-post .desc {
+  flex-grow: 1;
+}
+
+.popular_post .single-popular-post .desc h4 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  line-height: 1.4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.popular_post .single-popular-post .desc h4 a {
+  color: var(--text-dark);
+}
+
+.popular_post .single-popular-post:hover {
+  background: var(--white);
+  box-shadow: -10px 10px 30px rgba(153, 153, 153, 0.2);
+}
+
+.popular_post_widget .widget_title {
+  font-size: 18px;
+  color: var(--text-dark);
+  margin-bottom: 20px;
+}
+
+.popular_post_widget .post_item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.popular_post_widget .post_item img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-right: 10px;
+}
+
+.popular_post_widget .post_item .media-body h3 {
+  font-size: 13px;
+  margin-bottom: 3px;
+  color: var(--text-dark);
+  line-height: 1.4;
+}
+
+.popular_post_widget .post_item .media-body h3 a {
+  color: var(--text-dark);
+  transition: color 0.3s ease;
+}
+
+.popular_post_widget .post_item .media-body h3 a:hover {
+  color: var(--secondary-color);
+}
+
+.popular_post_widget .post_item .media-body p {
+  font-size: 11px;
+  color: var(--text-light);
+}
+
+/* 08/ Travel Category
+---------------------------------------------------- */
+.travel_category {
+  padding: 150px 0 120px;
+}
+
+.travel_category .container-fluid {
+  position: relative;
+  padding-left: 20%;
+  padding-right: 0;
+}
+
+.travel_category .container-fluid:after {
+  content: '';
+  position: absolute;
+  top: 120px;
+  right: 25%;
+  bottom: -53px;
+  left: 0;
+  background: var(--background-light);
+  z-index: -1;
+}
+
+.single_travel {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.single_travel .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  transition: background 0.3s ease;
+}
+
+.single_travel:hover .overlay {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.single_travel .text-wrap {
+  position: absolute;
+  bottom: 80px;
+  left: 20px;
+  right: 20px;
+  color: var(--white);
+}
+
+.single_travel .text-wrap h3 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.single_travel .text-wrap h3 a {
+  color: var(--white);
+  transition: color 0.3s ease;
+}
+
+.single_travel .text-wrap h3 a:hover {
+  color: var(--secondary-color);
+}
+
+/* 09/ Places & Gallery
+---------------------------------------------------- */
+.different_places {
+  padding: 120px 0;
+}
+
+.single_place {
+  position: relative;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.single_place img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.single_place .overlay {
+  background: rgba(0, 0, 0, 0.3);
+  transition: background 0.3s ease;
+}
+
+.single_place:hover .overlay {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.single_place h4 {
+  color: var(--white);
+  font-size: 24px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* 10/ Widgets
+---------------------------------------------------- */
+.blog_right_sidebar {
+  padding: 30px;
+  background: var(--background-light);
+}
+
+.blog_right_sidebar .widget_title {
+  font-size: 18px;
+  line-height: 20px;
+  color: var(--text-dark);
+  padding: 6px 0 6px 50px;
+  margin-bottom: 30px;
+  position: relative;
+  font-weight: bold;
+}
+
+.blog_right_sidebar .widget_title:before {
+  content: "";
+  width: 30px;
+  height: 4px;
+  background: var(--primary-color);
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* 11/ Forms
+---------------------------------------------------- */
+.contact_area {
+  padding: 80px 0;
+  background: var(--white);
+}
+
+.contact_area .contact_form .form-group {
+  margin-bottom: 20px;
+}
+
+.contact_area .contact_form input,
+.contact_area .contact_form textarea {
+  border: 1px solid var(--border-light);
+  border-radius: 5px;
+  padding: 12px 15px;
+  font-size: 14px;
+  color: var(--text-dark);
+  width: 100%;
+}
+
+.contact_area .contact_form input:focus,
+.contact_area .contact_form textarea:focus {
+  border-color: var(--secondary-color);
+  outline: none;
+  box-shadow: none;
+}
+
+.contact_area .contact_form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.contact_area .contact_form .submit_btn {
+  background: var(--secondary-color);
+  color: var(--white);
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.contact_area .contact_form .submit_btn:hover {
+  background: #e07b00;
+}
+
+/* 12/ Footer
+---------------------------------------------------- */
+.footer-area {
+  background: var(--background-light);
+  padding: 60px 0;
+}
+
+.single-footer-widget.footer_middle {
+  text-align: center;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.single-footer-widget.footer_middle img {
+  max-width: 150px;
+  height: auto;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+.single-footer-widget.footer_middle p {
+  font-size: 16px;
+  color: #555555;
+  margin-bottom: 20px;
+}
+
+.subscribe_form {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.subscribe_form .input-group {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border-light);
+  border-radius: 25px;
+  overflow: hidden;
+  background: var(--white);
+}
+
+.subscribe_form input {
+  border: none;
+  padding: 12px 20px;
+  flex-grow: 1;
+  font-size: 14px;
+  color: var(--text-dark);
+}
+
+.subscribe_form input:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.subscribe_form .sub-btn {
+  background: var(--secondary-color);
+  color: var(--white);
+  border: none;
+  padding: 12px 20px;
+  border-radius: 0 25px 25px 0;
+  transition: background 0.3s ease;
+}
+
+.subscribe_form .sub-btn:hover {
+  background: #e07b00;
+}
+
+.footer-bottom.footer_copy {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.footer-social a {
+  font-size: 18px;
+  color: var(--text-dark);
+  transition: color 0.3s ease;
+}
+
+.footer-social a:hover {
+  color: var(--secondary-color);
+}
+
+.footer-text {
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+/* 13/ Buttons
+---------------------------------------------------- */
+.main_btn {
+  display: inline-block;
+  background: var(--primary-color);
+  padding: 0 50px;
+  color: var(--white);
+  font-family: "Playfair Display", serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 48px;
+  border-radius: 0;
+  border: 1px solid var(--primary-color);
+  cursor: pointer;
+  transition: all 0.3s linear;
+}
+
+.main_btn:hover {
+  background: transparent;
+  color: var(--primary-color);
+}
+
+.submit_btn {
+  background: var(--text-dark);
+  padding: 0 40px;
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 50px;
+  border-radius: 0;
+  border: 1px solid var(--text-dark);
+  cursor: pointer;
+  transition: all 0.3s linear;
+}
+
+.submit_btn:hover {
+  background: transparent;
+  color: var(--primary-color);
+}
+
+.white_bg_btn {
+  background: var(--background-light);
+  padding: 0 35px;
+  color: var(--text-dark);
+  font-family: "Playfair Display", serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 34px;
+  border-radius: 0;
+  border: 1px solid var(--border-dark);
+  cursor: pointer;
+  transition: all 0.3s linear;
+}
+
+.white_bg_btn:hover {
+  background: var(--primary-color);
+  color: var(--white);
+  border-color: var(--primary-color);
+}
+
+/* 14/ Page Transitions
+---------------------------------------------------- */
+.page-transition {
+  opacity: 1;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.page-transition-exit {
+  opacity: 0;
+}
+
+.page-transition-enter {
+  opacity: 0;
+}
+
+.page-transition-enter-active {
+  opacity: 1;
+  transition: opacity 0.5s ease-in-out;
+}
+
+/* 15/ Responsive
+---------------------------------------------------- */
+@media (max-width: 1199px) {
+  .section-gap { padding: 100px 0; }
+  .main_title h1 { font-size: 30px; }
+  .main_title p { margin-top: 15px; }
+}
+
+@media (max-width: 991px) {
+  .section-gap { padding: 60px 0; }
+  .header_area .navbar {
+    background: var(--white);
+    padding: 10px 15px;
+  }
+  .header_area .navbar .navbar-nav.menu_nav {
+    width: 100%;
+    text-align: center;
+  }
+  .header_area .navbar .navbar-nav.menu_nav .nav-item {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+  .header_area .navbar .navbar-nav.menu_nav .nav-item .nav-link {
+    line-height: 40px;
+    font-size: 14px;
+  }
+  .header_area .navbar .search_btn {
+    margin-left: 0;
+    margin-top: 10px;
+  }
+  .navbar-brand.logo_h img {
+    max-width: 100px;
+  }
+}
+
+@media (max-width: 768px) {
+  .home_banner_area .owl-dots { display: none !important; }
+  .home_banner_area .blog_text img { height: 200px; }
+  .home_banner_area .blog_text h2 { font-size: 22px; }
+  .home_banner_area .blog_text p { font-size: 14px; }
+  .footer-social a { font-size: 16px; }
+}
+
+@media (max-width: 576px) {
+  .main_title h1 { font-size: 30px; }
+  .single-footer-widget.footer_middle img { max-width: 120px; }
+  .single-footer-widget.footer_middle p { font-size: 14px; }
+  .subscribe_form { max-width: 300px; }
+  .subscribe_form input { padding: 10px 15px; font-size: 12px; }
+  .subscribe_form .sub-btn { padding: 10px 15px; }
+  .contact_area .mapBox { height: 300px; }
+  .contact_area .contact_info .info_item i { font-size: 20px; }
+  .contact_area .contact_info .info_item h6 { font-size: 14px; }
+  .contact_area .contact_info .info_item p { font-size: 12px; }
+  .contact_area .contact_form input,
+  .contact_area .contact_form textarea { font-size: 12px; padding: 10px 12px; }
+  .contact_area .contact_form .submit_btn { padding: 10px 20px; font-size: 12px; }
+  .archive_area .main_title h1 { font-size: 24px; }
+  .archive_area .main_title p { font-size: 14px; }
+  .archive_area .single_travel img { height: 200px; }
+  .archive_area .single_travel h3 { font-size: 16px; }
+  .archive_area .single_travel p { font-size: 12px; }
+  .popular_post_widget .widget_title { font-size: 16px; }
+  .popular_post_widget .post_item img { width: 50px; height: 50px; }
+  .popular_post_widget .post_item .media-body h3 { font-size: 12px; }
+  .popular_post_widget .post_item .media-body p { font-size: 10px; }
+  .navbar-brand.logo_h img {
+    max-width: 80px;
+  }
+  .header_area .navbar .navbar-nav.menu_nav .nav-item {
+    margin-right: 0;
+    margin-bottom: 5px;
+  }
+  .header_area .navbar .navbar-nav.menu_nav .nav-item .nav-link {
+    font-size: 12px;
+    line-height: 30px;
+  }
+  .header_area .navbar .search_btn {
+    width: 30px;
+    height: 30px;
+  }
+  .header_area .navbar .search_btn i {
+    font-size: 14px;
+  }
+}
+
+/* ... (kode CSS sebelumnya dari style.css tetap sama) ... */
+
+/* Page Transitions */
+body.page-transition {
+  opacity: 1;
+  transition: opacity 0.5s ease-in-out !important;
+}
+
+body.page-transition-exit {
+  opacity: 0 !important;
+}
+
+body.page-transition-enter {
+  opacity: 0 !important;
+}
+
+body.page-transition-enter-active {
+  opacity: 1 !important;
+  transition: opacity 0.5s ease-in-out !important;
+}
+
+/* ... (kode CSS sebelumnya tetap sama hingga bagian Header) ... */
+
+/* 05/ Header
+---------------------------------------------------- */
+.header_area {
+  position: absolute;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 99;
+  transition: background 0.4s ease;
+}
+
+.header_area .navbar {
+  background: transparent;
+  padding: 5px 0; /* Kurangi padding untuk tinggi lebih kecil */
+}
+
+.header_area .navbar .navbar-brand.logo_h img {
+  max-width: 80px; /* Kurangi ukuran logo */
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.header_area .navbar .navbar-nav.menu_nav {
+  display: flex;
+  align-items: center;
+}
+
+.header_area .navbar .navbar-nav.menu_nav .nav-item {
+  margin-right: 15px; /* Kurangi margin antar item */
+}
+
+.header_area .navbar .navbar-nav.menu_nav .nav-item .nav-link {
+  font: 500 14px/40px "Roboto", sans-serif; /* Kurangi line-height dari 60px ke 40px */
+  text-transform: capitalize;
+  color: var(--text-dark);
+  padding: 0 10px; /* Kurangi padding horizontal */
+}
+
+.header_area .navbar .navbar-nav.menu_nav .nav-item:hover .nav-link,
+.header_area .navbar .navbar-nav.menu_nav .nav-item.active .nav-link {
+  color: var(--primary-color);
+}
+
+/* Tombol Pencarian */
+.header_area .navbar .search_btn {
+  background: transparent;
+  border: 1px solid var(--border-light);
+  border-radius: 50%;
+  width: 30px; /* Kurangi ukuran tombol */
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-left: 10px;
+}
+
+.header_area .navbar .search_btn i {
+  font-size: 14px;
+  color: var(--text-dark);
+}
+
+.header_area .navbar .search_btn:hover {
+  background: var(--secondary-color);
+  border-color: var(--secondary-color);
+}
+
+.header_area .navbar .search_btn:hover i {
+  color: var(--white);
+}
+
+/* Navbar Toggler */
+.header_area .navbar .navbar-toggler {
+  border: none;
+  padding: 5px;
+}
+
+.header_area .navbar .navbar-toggler .icon-bar {
+  display: block;
+  width: 20px; /* Kurangi ukuran ikon toggler */
+  height: 2px;
+  background-color: var(--text-dark);
+  margin: 3px 0; /* Kurangi jarak antar bar */
+  transition: all 0.2s ease;
+}
+
+.header_area .navbar .navbar-toggler[aria-expanded="true"] .icon-bar:nth-child(2) {
+  opacity: 0;
+}
+
+.header_area .navbar .navbar-toggler[aria-expanded="true"] .icon-bar:nth-child(1) {
+  transform: rotate(45deg) translate(4px, 4px); /* Sesuaikan transformasi */
+}
+
+.header_area .navbar .navbar-toggler[aria-expanded="true"] .icon-bar:nth-child(3) {
+  transform: rotate(-45deg) translate(4px, -4px);
+}
+
+/* Navbar Fixed */
+.header_area.navbar_fixed .main_menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: var(--white);
+  box-shadow: 0 3px 16px rgba(0, 0, 0, 0.1);
+  z-index: 999;
+  transition: background 0.4s ease;
+}
+
+.header_area.navbar_fixed .navbar {
+  padding: 5px 0; /* Konsisten dengan navbar non-fixed */
+}
+
+.header_area.navbar_fixed .navbar .navbar-nav.menu_nav .nav-item .nav-link {
+  line-height: 35px; /* Kurangi line-height untuk navbar fixed */
+}
+
+.header_area.navbar_fixed .navbar .search_btn {
+  line-height: 30px; /* Sesuaikan dengan tombol pencarian */
+}
+
+/* ... (kode CSS lainnya tetap sama hingga bagian Responsive) ... */
+
+/* 15/ Responsive
+---------------------------------------------------- */
+@media (max-width: 1199px) {
+  .section-gap { padding: 100px 0; }
+  .main_title h1 { font-size: 30px; }
+  .main_title p { margin-top: 15px; }
+}
+
+@media (max-width: 991px) {
+  .section-gap { padding: 60px 0; }
+  .header_area .navbar {
+    background: var(--white);
+    padding: 5px 10px; /* Kurangi padding */
+  }
+  .header_area .navbar .navbar-nav.menu_nav {
+    width: 100%;
+    text-align: center;
+  }
+  .header_area .navbar .navbar-nav.menu_nav .nav-item {
+    margin-right: 0;
+    margin-bottom: 8px; /* Kurangi margin-bottom */
+  }
+  .header_area .navbar .navbar-nav.menu_nav .nav-item .nav-link {
+    line-height: 30px; /* Kurangi line-height */
+    font-size: 14px;
+  }
+  .header_area .navbar .search_btn {
+    margin-left: 0;
+    margin-top: 8px;
+    width: 28px;
+    height: 28px;
+  }
+  .navbar-brand.logo_h img {
+    max-width: 80px; /* Konsisten dengan desktop */
+  }
+}
+
+@media (max-width: 576px) {
+  .main_title h1 { font-size: 30px; }
+  .single-footer-widget.footer_middle img { max-width: 120px; }
+  .single-footer-widget.footer_middle p { font-size: 14px; }
+  .subscribe_form { max-width: 300px; }
+  .subscribe_form input { padding: 10px 15px; font-size: 12px; }
+  .subscribe_form .sub-btn { padding: 10px 15px; }
+  .contact_area .mapBox { height: 300px; }
+  .contact_area .contact_info .info_item i { font-size: 20px; }
+  .contact_area .contact_info .info_item h6 { font-size: 14px; }
+  .contact_area .contact_info .info_item p { font-size: 12px; }
+  .contact_area .contact_form input,
+  .contact_area .contact_form textarea { font-size: 12px; padding: 10px 12px; }
+  .contact_area .contact_form .submit_btn { padding: 10px 20px; font-size: 12px; }
+  .archive_area .main_title h1 { font-size: 24px; }
+  .archive_area .main_title p { font-size: 14px; }
+  .archive_area .single_travel img { height: 200px; }
+  .archive_area .single_travel h3 { font-size: 16px; }
+  .archive_area .single_travel p { font-size: 12px; }
+  .popular_post_widget .widget_title { font-size: 16px; }
+  .popular_post_widget .post_item img { width: 50px; height: 50px; }
+  .popular_post_widget .post_item .media-body h3 { font-size: 12px; }
+  .popular_post_widget .post_item .media-body p { font-size: 10px; }
+  .navbar-brand.logo_h img {
+    max-width: 70px; /* Kurangi ukuran logo lebih lanjut */
+  }
+  .header_area .navbar .navbar-nav.menu_nav .nav-item {
+    margin-right: 0;
+    margin-bottom: 5px;
+  }
+  .header_area .navbar .navbar-nav.menu_nav .nav-item .nav-link {
+    font-size: 12px;
+    line-height: 25px; /* Kurangi line-height untuk ponsel */
+  }
+  .header_area .navbar .search_btn {
+    width: 25px;
+    height: 25px;
+  }
+  .header_area .navbar .search_btn i {
+    font-size: 12px;
+  }
+}
